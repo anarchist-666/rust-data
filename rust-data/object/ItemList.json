@@ -1582,7 +1582,7 @@
   },
   {
     "ShortName": "ammo.rifle.hv",
-    "NameRussian": "Патрон 5.56-мм(скоростной)",
+    "NameRussian": "Скоростной патрон 5.56-мм",
     "NameEnglish": "HV 5.56 Rifle Ammo",
     "ItemId": 1712070256,
     "ItemCategory": "Ammunition",
@@ -1860,6 +1860,26 @@
     ]
   },
   {
+    "ShortName": "door.double.hinged.metal.founders",
+    "NameRussian": "Двойная металлическая дверь основателей",
+    "NameEnglish": "Founders Sheet Metal Double Door",
+    "ItemId": -192352627,
+    "ItemCategory": "Construction",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModDeployable",
+      "ItemBlueprint",
+      "ItemModEntity",
+      "ItemMod"
+    ]
+  },
+  {
     "ShortName": "door.hinged.boat.wood",
     "NameRussian": "Wooden Boat Door",
     "NameEnglish": "Wooden Boat Door",
@@ -1940,6 +1960,26 @@
     ]
   },
   {
+    "ShortName": "door.hinged.metal.founders",
+    "NameRussian": "Дверь основателей из листового металла",
+    "NameEnglish": "Founders Sheet Metal Door",
+    "ItemId": 814903778,
+    "ItemCategory": "Construction",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModDeployable",
+      "ItemBlueprint",
+      "ItemModEntity",
+      "ItemMod"
+    ]
+  },
+  {
     "ShortName": "floor.grill",
     "NameRussian": "Решётчатый настил",
     "NameEnglish": "Floor grill",
@@ -1981,7 +2021,7 @@
   },
   {
     "ShortName": "floor.triangle.ladder.hatch.toptier",
-    "NameRussian": "Треугольный бронированный люк с лестницей",
+    "NameRussian": "Треугольный бронированный лестничный люк",
     "NameEnglish": "Armored Triangle Ladder Hatch",
     "ItemId": -478923685,
     "ItemCategory": "Construction",
@@ -2201,7 +2241,7 @@
   },
   {
     "ShortName": "wall.external.high.legacy",
-    "NameRussian": "High External Legacy Wall",
+    "NameRussian": "Высокая внешняя стена Legacy",
     "NameEnglish": "High External Legacy Wall",
     "ItemId": -1993883724,
     "ItemCategory": "Construction",
@@ -4828,6 +4868,27 @@
     ]
   },
   {
+    "ShortName": "vest.metal.cobalt",
+    "NameRussian": "Металлический нагрудник Cobalt",
+    "NameEnglish": "Cobalt Metal Chest Plate",
+    "ItemId": 1561043322,
+    "ItemCategory": "Attire",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModWearable",
+      "ItemMod",
+      "ItemBlueprint",
+      "ItemModContainerArmorSlot",
+      "ItemModContainer"
+    ]
+  },
+  {
     "ShortName": "metal.plate.torso",
     "NameRussian": "Металлический нагрудник",
     "NameEnglish": "Metal Chest Plate",
@@ -5600,7 +5661,7 @@
   },
   {
     "ShortName": "wall.animal.fence.gate",
-    "NameRussian": "Animal Fence Gate",
+    "NameRussian": "Ворота для загона",
     "NameEnglish": "Animal Fence Gate",
     "ItemId": 1143376304,
     "ItemCategory": "Construction",
@@ -5620,7 +5681,7 @@
   },
   {
     "ShortName": "wall.animal.fence",
-    "NameRussian": "Animal Fence",
+    "NameRussian": "Забор для загона",
     "NameEnglish": "Animal Fence",
     "ItemId": -1814195745,
     "ItemCategory": "Construction",
@@ -6008,7 +6069,7 @@
   },
   {
     "ShortName": "generator.biofuel",
-    "NameRussian": "Генератор Биотоплива",
+    "NameRussian": "Генератор на биотопливе",
     "NameEnglish": "Biofuel Generator",
     "ItemId": -1661343913,
     "ItemCategory": "Items",
@@ -6106,7 +6167,7 @@
   },
   {
     "ShortName": "plank",
-    "NameRussian": "Планка",
+    "NameRussian": "Маленький трап",
     "NameEnglish": "Plank",
     "ItemId": -952411326,
     "ItemCategory": "Items",
@@ -6146,7 +6207,7 @@
   },
   {
     "ShortName": "small_ramp",
-    "NameRussian": "Маленькая рампа",
+    "NameRussian": "Разворачиваемый трап",
     "NameEnglish": "Small Ramp",
     "ItemId": -158718378,
     "ItemCategory": "Items",
@@ -7243,7 +7304,7 @@
   },
   {
     "ShortName": "halloween.string.lights",
-    "NameRussian": "Halloween String Lights",
+    "NameRussian": "Хеллоуиновские ленточные огни",
     "NameEnglish": "Halloween String Lights",
     "ItemId": 139776459,
     "ItemCategory": "Items",
@@ -7263,7 +7324,7 @@
   },
   {
     "ShortName": "halloweenwreath",
-    "NameRussian": "Halloween Wreath",
+    "NameRussian": "Хеллоуиновский венок",
     "NameEnglish": "Halloween Wreath",
     "ItemId": 1174330346,
     "ItemCategory": "Items",
@@ -7541,7 +7602,7 @@
   },
   {
     "ShortName": "abyss.barrel.horizontal",
-    "NameRussian": "Горизонтальный резервуар из Бездны",
+    "NameRussian": "Горизонтальная бочка для хранения «Бездна»",
     "NameEnglish": "Abyss Horizontal Storage Tank",
     "ItemId": -880494890,
     "ItemCategory": "Items",
@@ -7561,7 +7622,7 @@
   },
   {
     "ShortName": "abyss.barrel.vertical",
-    "NameRussian": "Вертикальный резервуар из Бездны",
+    "NameRussian": "Вертикальная бочка из бездны",
     "NameEnglish": "Abyss Vertical Storage Tank",
     "ItemId": -919882824,
     "ItemCategory": "Items",
@@ -7761,7 +7822,7 @@
   },
   {
     "ShortName": "component.box.metal.large",
-    "NameRussian": "Большой металлический ящик для компонентов",
+    "NameRussian": "Ящик для металла",
     "NameEnglish": "Metal Storage Box",
     "ItemId": 1465782238,
     "ItemCategory": "Items",
@@ -8001,7 +8062,7 @@
   },
   {
     "ShortName": "krieg.storage.horizontal",
-    "NameRussian": "Ящики Корпуса Крига",
+    "NameRussian": "Ящик Корпуса смерти Крига",
     "NameEnglish": "Krieg Storage Crates",
     "ItemId": 652793345,
     "ItemCategory": "Items",
@@ -8021,7 +8082,7 @@
   },
   {
     "ShortName": "krieg.storage.vertical",
-    "NameRussian": "Бочки Корпуса Крига",
+    "NameRussian": "Бочка Корпуса смерти Крига",
     "NameEnglish": "Krieg Storage Barrel",
     "ItemId": 1305765685,
     "ItemCategory": "Items",
@@ -8338,7 +8399,7 @@
   },
   {
     "ShortName": "neonsigntr",
-    "NameRussian": "Twitch Rivals Neon Sign",
+    "NameRussian": "Неоновая табличка Twitch Rivals",
     "NameEnglish": "Twitch Rivals Neon Sign",
     "ItemId": 381595627,
     "ItemCategory": "Electrical",
@@ -9894,12 +9955,13 @@
       "ItemModDeployable",
       "ItemBlueprint",
       "ItemModSculpture",
-      "ItemModAssociatedEntity`1[AssociatedSculptureStorage]"
+      "ItemModAssociatedEntity`1[AssociatedSculptureStorage]",
+      "ItemModChildIO"
     ]
   },
   {
     "ShortName": "sculpture.rock",
-    "NameRussian": "Stone Sculpture",
+    "NameRussian": "Каменная скульптура",
     "NameEnglish": "Stone Sculpture",
     "ItemId": 1852905808,
     "ItemCategory": "Fun",
@@ -10535,7 +10597,7 @@
   },
   {
     "ShortName": "spikes.trap",
-    "NameRussian": "Spike Trap",
+    "NameRussian": "Ловушка с шипами",
     "NameEnglish": "Small Spike Trap",
     "ItemId": -1850297170,
     "ItemCategory": "Traps",
@@ -10555,7 +10617,7 @@
   },
   {
     "ShortName": "spinner.wheel",
-    "NameRussian": "Spinning Wheel",
+    "NameRussian": "Вращающееся колесо",
     "NameEnglish": "Spinning Wheel",
     "ItemId": -1100422738,
     "ItemCategory": "Items",
@@ -10600,6 +10662,26 @@
     "NameRussian": "Стол",
     "NameEnglish": "Table",
     "ItemId": 593465182,
+    "ItemCategory": "Items",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModDeployable",
+      "ItemBlueprint",
+      "ItemModEntity",
+      "ItemMod"
+    ]
+  },
+  {
+    "ShortName": "tattoochair",
+    "NameRussian": "Tattoo Chair",
+    "NameEnglish": "Tattoo Chair",
+    "ItemId": -73737680,
     "ItemCategory": "Items",
     "Components": [
       "UnityEngine.Transform",
@@ -11513,7 +11595,7 @@
   },
   {
     "ShortName": "bread.brioche.loaf",
-    "NameRussian": "Хлеб Бриошь",
+    "NameRussian": "Хлеб бриошь",
     "NameEnglish": "Brioche Bread",
     "ItemId": -909588488,
     "ItemCategory": "Food",
@@ -12682,7 +12764,7 @@
   },
   {
     "ShortName": "muttonmeat.cooked",
-    "NameRussian": "Cooked Mutton",
+    "NameRussian": "Жареная баранина",
     "NameEnglish": "Cooked Mutton",
     "ItemId": -319133397,
     "ItemCategory": "Food",
@@ -12705,7 +12787,7 @@
   },
   {
     "ShortName": "muttonmeat",
-    "NameRussian": "Raw Mutton",
+    "NameRussian": "Сырая баранина",
     "NameEnglish": "Raw Mutton",
     "ItemId": -1957595450,
     "ItemCategory": "Food",
@@ -12728,7 +12810,7 @@
   },
   {
     "ShortName": "muttonmeat.spoiled",
-    "NameRussian": "Spoiled Mutton",
+    "NameRussian": "Испорченная баранина",
     "NameEnglish": "Spoiled Mutton",
     "ItemId": 1751463672,
     "ItemCategory": "Food",
@@ -13015,7 +13097,7 @@
   },
   {
     "ShortName": "milk",
-    "NameRussian": "Milk",
+    "NameRussian": "Молоко",
     "NameEnglish": "Milk",
     "ItemId": 325350919,
     "ItemCategory": "Food",
@@ -13037,7 +13119,7 @@
   },
   {
     "ShortName": "skimmedmilk",
-    "NameRussian": "Skimmed Milk",
+    "NameRussian": "Обезжиренное молоко",
     "NameEnglish": "Skimmed Milk",
     "ItemId": -1019639625,
     "ItemCategory": "Food",
@@ -13967,8 +14049,28 @@
     ]
   },
   {
+    "ShortName": "lock.code.cobalt",
+    "NameRussian": "Cobalt Codelock",
+    "NameEnglish": "Cobalt Codelock",
+    "ItemId": 890463581,
+    "ItemCategory": "Construction",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModDeployable",
+      "ItemBlueprint",
+      "ItemModEntity",
+      "ItemMod"
+    ]
+  },
+  {
     "ShortName": "lock.code.a.pilot",
-    "NameRussian": "Flight Control Codelock",
+    "NameRussian": "Кодовый замок управления полётом",
     "NameEnglish": "Flight Control Codelock",
     "ItemId": 1586884551,
     "ItemCategory": "Construction",
@@ -16099,7 +16201,7 @@
   },
   {
     "ShortName": "alien.costume",
-    "NameRussian": "Alien Costume",
+    "NameRussian": "Костюм инопланетянина",
     "NameEnglish": "Alien Costume",
     "ItemId": 1930628359,
     "ItemCategory": "Attire",
@@ -19352,7 +19454,7 @@
   },
   {
     "ShortName": "mrspice.can",
-    "NameRussian": "Mr Spice Can",
+    "NameRussian": "Банка Mr Spice",
     "NameEnglish": "Mr Spice Can",
     "ItemId": -648077743,
     "ItemCategory": "Food",
@@ -20378,7 +20480,7 @@
   },
   {
     "ShortName": "blueprintbook",
-    "NameRussian": "Blueprint Book",
+    "NameRussian": "Книга чертежей",
     "NameEnglish": "Blueprint Book",
     "ItemId": -1896395719,
     "ItemCategory": "Component",
@@ -20394,7 +20496,7 @@
   },
   {
     "ShortName": "blueprintfragment",
-    "NameRussian": "Blueprint Fragment",
+    "NameRussian": "Фрагмент чертежа",
     "NameEnglish": "Blueprint Fragment",
     "ItemId": -143481979,
     "ItemCategory": "Component",
@@ -20412,7 +20514,7 @@
   },
   {
     "ShortName": "blueprintpage",
-    "NameRussian": "Blueprint Page",
+    "NameRussian": "Страница чертежа",
     "NameEnglish": "Blueprint Page",
     "ItemId": -1716287874,
     "ItemCategory": "Component",
@@ -20967,7 +21069,7 @@
   },
   {
     "ShortName": "thruster.module",
-    "NameRussian": "Thruster Module",
+    "NameRussian": "Модуль маневрового двигателя",
     "NameEnglish": "Thruster Module",
     "ItemId": 1754952075,
     "ItemCategory": "Component",
@@ -21042,7 +21144,7 @@
   },
   {
     "ShortName": "wool",
-    "NameRussian": "Wool",
+    "NameRussian": "Шерсть",
     "NameEnglish": "Wool",
     "ItemId": 204391867,
     "ItemCategory": "Resources",
@@ -22708,7 +22810,7 @@
   },
   {
     "ShortName": "shears",
-    "NameRussian": "Shears",
+    "NameRussian": "Ножницы",
     "NameEnglish": "Shears",
     "ItemId": -1953695556,
     "ItemCategory": "Tool",
@@ -23975,7 +24077,7 @@
   },
   {
     "ShortName": "rifle.ak.glass.blue",
-    "NameRussian": "Crystal Assault Rifle Sapphire",
+    "NameRussian": "Кристальный штурмовой автомат — Сапфир",
     "NameEnglish": "Crystal Assault Rifle Sapphire",
     "ItemId": -1156572922,
     "ItemCategory": "Weapon",
@@ -23996,7 +24098,7 @@
   },
   {
     "ShortName": "rifle.ak.glass.green",
-    "NameRussian": "Crystal Assault Rifle Emerald",
+    "NameRussian": "Кристальный штурмовой автомат — Изумруд",
     "NameEnglish": "Crystal Assault Rifle Emerald",
     "ItemId": -75136407,
     "ItemCategory": "Weapon",
@@ -24017,7 +24119,7 @@
   },
   {
     "ShortName": "rifle.ak.glass",
-    "NameRussian": "Crystal Assault Rifle Diamond",
+    "NameRussian": "Кристальная Штурмовая винтовка Бриллиант",
     "NameEnglish": "Crystal Assault Rifle Diamond",
     "ItemId": -1920964108,
     "ItemCategory": "Weapon",
@@ -24038,7 +24140,7 @@
   },
   {
     "ShortName": "rifle.ak.glass.pink",
-    "NameRussian": "Crystal Assault Rifle Pink Diamond",
+    "NameRussian": "Кристальный штурмовой автомат — Розовый алмаз",
     "NameEnglish": "Crystal Assault Rifle Pink Diamond",
     "ItemId": -1795386514,
     "ItemCategory": "Weapon",
@@ -24059,7 +24161,7 @@
   },
   {
     "ShortName": "rifle.ak.glass.red",
-    "NameRussian": "Crystal Assault Rifle Ruby",
+    "NameRussian": "Кристальный штурмовой автомат — Рубин",
     "NameEnglish": "Crystal Assault Rifle Ruby",
     "ItemId": -1045971123,
     "ItemCategory": "Weapon",
@@ -24121,7 +24223,7 @@
   },
   {
     "ShortName": "rifle.ak.med",
-    "NameRussian": "Medieval Assault Rifle",
+    "NameRussian": "Средневековая штурмовая винтовка",
     "NameEnglish": "Medieval Assault Rifle",
     "ItemId": 472505338,
     "ItemCategory": "Weapon",
@@ -25969,7 +26071,7 @@
   },
   {
     "ShortName": "t1_smg",
-    "NameRussian": "Самодельный пистолет-пулемёт",
+    "NameRussian": "Кустарный пистолет пулемёт",
     "NameEnglish": "Handmade SMG",
     "ItemId": 2083256995,
     "ItemCategory": "Weapon",
@@ -26066,7 +26168,7 @@
   },
   {
     "ShortName": "smg.uzi",
-    "NameRussian": "Uzi",
+    "NameRussian": "Узи",
     "NameEnglish": "Uzi",
     "ItemId": 2125127001,
     "ItemCategory": "Weapon",
