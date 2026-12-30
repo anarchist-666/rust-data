@@ -1960,6 +1960,26 @@
     ]
   },
   {
+    "ShortName": "hazmat.door.hinged.metal",
+    "NameRussian": "Hazmat Sheet Metal Door",
+    "NameEnglish": "Hazmat Sheet Metal Door",
+    "ItemId": 518921775,
+    "ItemCategory": "Construction",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModDeployable",
+      "ItemBlueprint",
+      "ItemModEntity",
+      "ItemMod"
+    ]
+  },
+  {
     "ShortName": "door.hinged.metal.founders",
     "NameRussian": "Дверь основателей из листового металла",
     "NameEnglish": "Founders Sheet Metal Door",
@@ -3552,6 +3572,27 @@
       "ItemModWearable",
       "ItemMod",
       "ItemBlueprint",
+      "ItemModContainer"
+    ]
+  },
+  {
+    "ShortName": "hat.nutcracker",
+    "NameRussian": "Nutcracker Face Mask",
+    "NameEnglish": "Nutcracker Face Mask",
+    "ItemId": 890418251,
+    "ItemCategory": "Attire",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModWearable",
+      "ItemMod",
+      "ItemBlueprint",
+      "ItemModContainerArmorSlot",
       "ItemModContainer"
     ]
   },
@@ -7945,6 +7986,26 @@
     "NameRussian": "Ящик для дерева",
     "NameEnglish": "Wood Storage Box",
     "ItemId": 1044081720,
+    "ItemCategory": "Items",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModDeployable",
+      "ItemBlueprint",
+      "ItemModEntity",
+      "ItemMod"
+    ]
+  },
+  {
+    "ShortName": "box.hazmat.large",
+    "NameRussian": "Hazmat Large Wood Box",
+    "NameEnglish": "Hazmat Large Wood Box",
+    "ItemId": -319568761,
     "ItemCategory": "Items",
     "Components": [
       "UnityEngine.Transform",
@@ -25554,6 +25615,26 @@
     ]
   },
   {
+    "ShortName": "hazmat.pickaxe",
+    "NameRussian": "Hazmat Pickaxe",
+    "NameEnglish": "Hazmat Pickaxe",
+    "ItemId": 474510804,
+    "ItemCategory": "Tool",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModEntity",
+      "ItemMod",
+      "ItemBlueprint",
+      "ItemModProjectile"
+    ]
+  },
+  {
     "ShortName": "shotgun.waterpipe",
     "NameRussian": "Самодельный дробовик",
     "NameEnglish": "Waterpipe Shotgun",
@@ -25652,6 +25733,50 @@
       "ItemMod",
       "ItemModProjectile",
       "ItemBlueprint"
+    ]
+  },
+  {
+    "ShortName": "rock.sculptable.ice",
+    "NameRussian": "Sculptable Ice Rock",
+    "NameEnglish": "Sculptable Ice Rock",
+    "ItemId": -1732699683,
+    "ItemCategory": "Tool",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModEntity",
+      "ItemMod",
+      "ItemModProjectile",
+      "ItemBlueprint",
+      "ItemModSculptableRock",
+      "ItemModAssociatedEntity`1[SculptableRockCarving]"
+    ]
+  },
+  {
+    "ShortName": "rock.sculptable",
+    "NameRussian": "Sculptable Rock",
+    "NameEnglish": "Sculptable Rock",
+    "ItemId": 740465448,
+    "ItemCategory": "Tool",
+    "Components": [
+      "UnityEngine.Transform",
+      "UnityEngine.Component",
+      "UnityEngine.Object",
+      "System.Object",
+      "ItemDefinition",
+      "UnityEngine.MonoBehaviour",
+      "UnityEngine.Behaviour",
+      "ItemModEntity",
+      "ItemMod",
+      "ItemModProjectile",
+      "ItemBlueprint",
+      "ItemModSculptableRock",
+      "ItemModAssociatedEntity`1[SculptableRockCarving]"
     ]
   },
   {
